@@ -33,7 +33,7 @@ violet (`#8957e5`) accents, GitHub URL bottom-right.
 >
 > ⭐ Steal it here → github.com/bhupendra05/claude-commands
 >
-> (Original 99-list popularized by Ruben Hassid — this is the open-source, actually-runnable version.)
+> (Those "99 commands" cheat-sheets float around the AI community — this is the open-source, actually-runnable version.)
 >
 > #ClaudeCode #AI #LLM #Productivity #OpenSource #DeveloperTools #Prompting #BuildInPublic
 

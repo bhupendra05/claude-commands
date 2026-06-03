@@ -67,9 +67,10 @@ That's the whole trick. Steal the pattern and write your own.
 Add a file to `commands/`, re-run `python scripts/generate.py` if you want to regenerate the
 catalog, and `./install.sh` again. PRs with new commands welcome.
 
-## Credit
-The original 99-command list was popularized by **Ruben Hassid (“How to AI”)**. This repo is an
-independent, open-source implementation: the prompt bodies are written from scratch so the
-commands actually run, and the set is yours to edit and extend.
+## About
+Built and maintained by **Bhupendra Tale**. Every command, prompt body, the generator, and the
+installer in this repo are original work. "99-command" cheat-sheets circulate widely across the
+AI community as infographics — this is the open-source, *actually-runnable* take on that idea,
+yours to edit and extend.
 
 MIT © Bhupendra Tale
