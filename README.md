@@ -18,7 +18,8 @@ you can drop into Claude Code and use like `/eli10`, `/resumebullet`, `/tldr`.
 ```
 
 Every command is a tiny Markdown file with a prompt body — so you can read, edit, and fork any
-of them. Full list in **[COMMANDS.md](COMMANDS.md)**.
+of them. Full list in **[COMMANDS.md](COMMANDS.md)**. Not sure which to reach for? See
+**[USAGE.md — when to use which command](USAGE.md)** (organized by the situation you're in).
 
 ---
 
